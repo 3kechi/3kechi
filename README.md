@@ -2,134 +2,110 @@
 <h1 align="center">👋 Hi, I'm Kechi</h1>
 
 <h3 align="center">
-  Full-Stack & Systems Developer · Node.js · TypeScript · Lua
+  Discord Bots · FiveM Systems · Full-Stack Developer
 </h3>
 
 <p align="center">
-  📍 Open to relocation — London, UK
+  Building Oxchi — bot infrastructure and management panels for game communities
 </p>
 
 <p align="center">
-
-  <img src="https://komarev.com/ghpvc/?username=3kechi&label=Views&color=blue&style=for-the-badge&base=3042" alt="Profile Views" />
-
+  📍 London, UK
 </p>
 
-## 🧑‍💻 Profile
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=3kechi&label=Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+</p>
 
-Full-Stack Developer focused on **scalable automation infrastructure**, **high-concurrency backend services**, and **custom game server systems (FiveM / Lua)**.
+## About
 
-I build production-ready systems with an emphasis on:
-- ⚡ Low-latency runtime execution & server optimization
-- 🛡️ Advanced security, moderation, and guard architectures
-- 🗄️ Resilient database design & state synchronization
+I design and ship the systems behind **Oxchi**: Discord bots, FiveM-facing automation, and the web panel that keeps those bots configurable in production.
+
+Day to day I work on:
+- Guard, ticket, moderation, and community management flows
+- Game-server integrations for FiveM, Roblox, and CS2 communities
+- Panel-driven bot setup so server owners can run the stack without touching code
 
 ---
 
-## 🧠 Most Used Languages
+## Languages I Use Most
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 </p>
 
 ---
 
-## 🧰 Core Tech Stack
+## Stack
 
-### 💻 Programming & Scripting
+### Runtime & Bots
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,lua,python,cpp,c" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,lua" />
 </p>
 
-- Asynchronous execution models & event-driven architecture
-- High-performance memory management & script execution optimization
-- Clean, modular, and maintainable codebase structure
+- Discord.js v14 bots with slash commands, components, and event-driven modules
+- Multi-bot product lines: Guard, Ticket, Moderation, Logs, Team, Shift, Stream alerts
+- Canvas cards, voice helpers, and live game-server status
+
+### Web
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,html,css" />
+</p>
+
+- Next.js dashboards for bot setup, billing, and live configuration
+- Server-rendered pages for product, help, and status surfaces
+- Clean admin UI for non-technical server owners
+
+### Data & Integrations
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,redis,supabase" />
+</p>
+
+- MongoDB / Mongoose for bot state, tickets, logs, and guild settings
+- Redis for cache and short-lived session data
+- Discord OAuth, role sync, and FiveM / CS2 server lookups
 
 ---
 
-### 🎨 Frontend & Web Applications
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,vue,tailwind,html,css" />
-</p>
-
-- Next.js (App Router, Server Actions, SSR)
-- React & Vue SPA architectures
-- Responsive UI & modern dashboard interfaces
-
----
-
-### 🔧 Backend & Distributed Services
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-- Discord Bot Infrastructure & API Integration (Oxchi Framework)
-- Stateful WebSocket & Real-Time Event Communication
-- Authentication, Token Validation & Role-Based Access Control (RBAC)
-
----
-
-### 🗄️ Databases & Caching
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase" />
-</p>
-
-- PostgreSQL & MySQL (Relational Data Modeling)
-- MongoDB (Document Storage)
-- Redis (In-memory caching & session management)
-- Supabase Integration
-
----
-
-### 🧩 ORMs & Query Builders
-<p align="left">
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma" />
-  <img src="https://img.shields.io/badge/Knex.js-E34F26?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge" />
-</p>
-
----
-
-## ⚙️ DevOps & Developer Tools
+## Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ubuntu,linux,bash,git,github,docker,vscode" />
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,docker" />
 </p>
 
-| Category | Tooling & Environments |
+| Area | What I use |
 |---|---|
-| **OS** | Ubuntu / Linux Server Administration |
-| **Scripting & Shell** | Bash Automation Scripts |
-| **Version Control** | Git / GitHub CI Integration |
-| **Environments** | Docker Containers |
+| Hosting | Linux VPS, process managers, always-on bot workers |
+| Source | Git / GitHub |
+| Delivery | Panel-based deploys and rolling bot updates |
 
 ---
 
-## 🌟 Selected Projects
+## Selected Work
 
-### 🤖 Oxchi Security & Management Bot Infrastructure
-**Multi-functional Discord & Game Server Management Bot Suite**
+### Oxchi Bot Suite
+**Discord products for community and game servers**
 
-- Automated moderation, ticketing, guard security, and server activity tracking
-- Highly configurable event handling with zero-downtime hot-reloading
-- Redis-backed rate-limiting and robust fault-tolerance
+- Guard that watches channel, role, and permission abuse, then logs and rolls back
+- Ticket flows with categories, staff claim, and stored transcripts
+- Moderation, logging, team applications, shift tracking, and stream alerts
+- Pack builds for FiveM, Roblox, and CS2 Jailbreak servers
 
-**Tech:** Node.js · TypeScript · Discord.js · PostgreSQL · Redis
+**Tech:** Node.js · Discord.js · MongoDB · WebSocket
 
 ---
 
-### 🎮 FiveM Server Resource Optimization & Automation
-**High-concurrency custom Lua resources and backend sync**
+### FiveM Community Automation
+**Discord-side control for roleplay servers**
 
-- Low-tick-rate optimization for active server environments
-- Secure client-server RPCs and anti-cheat validation layers
-- Live database persistence with async query queuing
+- Whitelist applications, staff review, and automatic role grants
+- Live player counts and server status inside Discord
+- Shared panel settings so moderation, guard, and support stay in one place
 
-**Tech:** Lua · JavaScript · MySQL · Redis
+**Tech:** Node.js · Lua · MongoDB · Discord API
 
 ---
 
@@ -152,9 +128,10 @@ I build production-ready systems with an emphasis on:
 
 ---
 
-## 📫 Contact & Connect
+## Contact
 
 <p align="left">
-  <a href="https://github.com/3kechi">🐙 GitHub (@3kechi)</a><br/>
-  💬 Discord: kechiw
+  <a href="https://github.com/3kechi">GitHub (@3kechi)</a><br/>
+  <a href="https://oxchi.com">oxchi.com</a><br/>
+  Discord: kechiw
 </p>
