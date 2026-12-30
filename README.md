@@ -133,5 +133,6 @@ Day to day I work on:
 <p align="left">
   <a href="https://github.com/3kechi">GitHub (@3kechi)</a><br/>
   <a href="https://oxchi.com">oxchi.com</a><br/>
+  <a href="kechi@oxchi.com">kechi@oxchi.com</a><br/>
   Discord: kechiw
 </p>
